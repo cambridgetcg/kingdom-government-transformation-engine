@@ -1,5 +1,7 @@
 # Government Transformation Engine: United Kingdom
 
+> **Finished as a design.** The review date, 21 September 2026, has passed and the website edition has been retired. The files here are the record. Archived in December 2026.
+
 A zero-dependency, offline Phase-0 producer for static transformation orientation across the six planes of the KINGDOM UK Government Engine:
 
 `Mandate → Jurisdiction → Law → Money → Delivery → Remedy`
